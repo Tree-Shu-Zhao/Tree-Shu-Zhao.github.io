@@ -409,12 +409,18 @@ h2::after {
   color: var(--leaf-4);
 }
 
-/* A quiet aside after a theme title. */
+/* A theme title with a quiet aside after it; the aside stays out of the heading. */
+.theme-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  column-gap: 16px;
+}
+
 .theme-tag {
   position: relative;
   /* Puts the 13px text on the 16px title's baseline. */
   top: 1px;
-  margin-left: 8px;
   font: 400 13px/1.4 var(--f-text);
   color: var(--ink-3);
 }
@@ -761,11 +767,6 @@ main.wrap {
   }
 
   /* The aside drops to its own line, under the title text. */
-  .theme h3:has(.theme-tag) {
-    flex-wrap: wrap;
-    row-gap: 0;
-  }
-
   .theme-tag {
     flex-basis: 100%;
     margin-left: 22px;

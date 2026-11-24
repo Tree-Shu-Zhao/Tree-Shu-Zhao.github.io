@@ -22,3 +22,4 @@ Folders that start with `_` are not published.
 - Preview: open `index.html` in a browser.
 - Check the exact GitHub Pages output: `bundle install`, then `bundle exec jekyll build`, and look in `_site/`.
 - Publish: push to `main`. The site updates in about a minute.
+- After changing `assets/css/pixel.css`, bump the `?v=` on its `<link>` in `index.html`. Browsers cache the page and the stylesheet for 10 minutes each, and a normal reload can otherwise pair the new page with the old stylesheet.
